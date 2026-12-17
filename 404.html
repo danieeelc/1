@@ -6,12 +6,12 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#efeee9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#141513" media="(prefers-color-scheme: dark)">
-  <title>Página no encontrada | Daniel Campos®</title>
+  <title>Página no encontrada | Daniel Campos</title>
   <link rel="icon" type="image/png" href="https://danieeelc.pages.dev/img/1.png">
   <link rel="apple-touch-icon" href="https://danieeelc.pages.dev/img/1.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@200..800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@200..800&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
   <script>
     try {
       document.documentElement.dataset.theme =
@@ -21,6 +21,8 @@
   </script>
   <style>
     :root {
+      --font-display: "Bricolage Grotesque", "Atkinson Hyperlegible Next", system-ui, sans-serif;
+      --font-body: "Atkinson Hyperlegible Next", system-ui, sans-serif;
       color-scheme: light;
       --paper: #efeee9; --paper-2: #e8e7e1; --surface: #f8f7f3;
       --ink: #171816; --muted: #5b5c56;
@@ -55,7 +57,7 @@
     ::selection { background: var(--blue-fill); color: #fff; }
     :focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
     .w { width: min(1440px, calc(100% - 100px)); margin-inline: auto; }
-    .mono { font-family: "DM Mono", monospace; font-size: 11px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
+    .mono { font-family: var(--font-body); font-size: 11px; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase; }
 
     /* Fondo: misma retícula y resplandor del inicio */
     body::before {
@@ -83,7 +85,7 @@
     .utility {
       width: 36px; height: 36px; display: grid; place-items: center; cursor: pointer;
       border: 1px solid var(--line); background: transparent; border-radius: 50%;
-      font: 11px "DM Mono", monospace; transition: border-color .4s var(--ease), background-color .4s var(--ease), color .4s var(--ease), transform .45s var(--ease);
+      font: 11px var(--font-body); transition: border-color .4s var(--ease), background-color .4s var(--ease), color .4s var(--ease), transform .45s var(--ease);
     }
     .utility:hover { border-color: var(--blue); color: var(--blue); background: var(--blue-soft); transform: translateY(-2px); }
     .utility svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
@@ -143,6 +145,14 @@
     .button .arrow { color: inherit; }
     .button:hover .arrow, .text-link:hover .arrow { transform: translate(3px,-3px); }
 
+    .wa-ico { width: 20px; height: 20px; fill: currentColor; flex: none; display: block; }
+    .btn-wa {
+      min-height: 54px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 24px;
+      border-radius: 999px; background: #25D366; color: #052e16; font-size: 14px; font-weight: 600;
+      box-shadow: 0 10px 24px -10px rgba(37,211,102,.7);
+      transition: transform .55s var(--ease), background-color .35s var(--ease), box-shadow .55s var(--ease);
+    }
+    .btn-wa:hover { background: #1fbd5b; transform: translateY(-4px); box-shadow: 0 16px 30px -10px rgba(37,211,102,.8); }
     .jump { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--line); max-width: 560px; }
     .jump .mono { color: var(--muted); margin-right: 6px; }
     .jump a {
@@ -165,9 +175,14 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
     }
+    .i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+    h1, .numeral { font-family: var(--font-display); font-weight: 600; letter-spacing: -.035em; }
+    .numeral { font-weight: 700; letter-spacing: -.06em; }
   </style>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet"><style>body,input,select,textarea,button,.mono{font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif!important}h1,h2,h3,h1 em,h2 em{font-family:"Bricolage Grotesque",system-ui,sans-serif!important;font-style:normal!important}html[data-theme="dark"] header{box-shadow:0 12px 32px #000d;border-bottom:1px solid #ffffff24}html[data-theme="dark"] footer{background:#050505;border-top:1px solid #ffffff2e}</style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol></svg>
   <header>
     <div class="bar w">
       <a class="brand" href="/" aria-label="Daniel Campos, inicio">
@@ -191,8 +206,8 @@
       <h1 data-t="title">Esta página<br><em>no existe.</em></h1>
       <p class="lead" data-t="lead">Puede que el enlace esté mal escrito o que la página ya no esté disponible. Vuelve al inicio o cuéntame sobre tu proyecto.</p>
       <div class="cta">
-        <a class="button" href="/"><span data-t="home">Volver al inicio</span><span class="arrow" aria-hidden="true">↗</span></a>
-        <a class="text-link" id="wa" href="https://wa.me/50370502502" target="_blank" rel="noopener"><span data-t="wa">Hablemos por WhatsApp</span><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="button" href="/"><span data-t="home">Volver al inicio</span><span class="arrow" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+        <a class="btn-wa" id="wa" href="https://wa.me/50370502502" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-t="wa">Hablemos por WhatsApp</span></a>
       </div>
       <nav class="jump" aria-label="Enlaces rápidos" data-aria-t="jumpnav">
         <span class="mono" data-t="jump">O ve directo a</span>
@@ -206,7 +221,7 @@
 
   <footer>
     <div class="foot w mono">
-      <span>© <span id="year">2026</span> Daniel Campos®</span>
+      <span>© <span id="year">2026</span> Daniel Campos</span>
       <span data-t="foot">Diseñado con intención.</span>
     </div>
   </footer>
@@ -217,7 +232,7 @@
       const $ = (id) => document.getElementById(id);
       const T = {
         es: {
-          doc: "Página no encontrada | Daniel Campos®",
+          doc: "Página no encontrada | Daniel Campos",
           label: "Error 404 — Página no encontrada",
           title: "Esta página<br><em>no existe.</em>",
           lead: "Puede que el enlace esté mal escrito o que la página ya no esté disponible. Vuelve al inicio o cuéntame sobre tu proyecto.",
@@ -228,7 +243,7 @@
           lgLabel: "Switch language to English", lgText: "EN", themeLabel: "Cambiar tema", navLabel: "Enlaces rápidos", brandLabel: "Daniel Campos, inicio"
         },
         en: {
-          doc: "Page not found | Daniel Campos®",
+          doc: "Page not found | Daniel Campos",
           label: "Error 404 — Page not found",
           title: "This page<br><em>doesn’t exist.</em>",
           lead: "The link may be mistyped, or the page may no longer be available. Head back home or tell me about your project.",
