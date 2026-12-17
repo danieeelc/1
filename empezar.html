@@ -4,33 +4,36 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#efeee9">
-<title>Empezar mi proyecto | Daniel Campos®</title>
+<title>Empezar mi proyecto | Daniel Campos</title>
 <meta name="description" content="Cuéntame sobre tu negocio y tu proyecto web. Te respondo en 1 a 3 días con una idea, un precio y un plazo por escrito.">
 <link rel="canonical" href="https://danieeelc.pages.dev/empezar">
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_SV">
-<meta property="og:site_name" content="Daniel Campos®">
-<meta property="og:title" content="Empezar mi proyecto | Daniel Campos®">
+<meta property="og:site_name" content="Daniel Campos">
+<meta property="og:title" content="Empezar mi proyecto | Daniel Campos">
 <meta property="og:description" content="Cuéntame sobre tu negocio y tu proyecto web. Te respondo en 1 a 3 días con una idea, un precio y un plazo por escrito.">
 <meta property="og:url" content="https://danieeelc.pages.dev/empezar">
 <meta property="og:image" content="https://danieeelc.pages.dev/img/x.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Empezar mi proyecto | Daniel Campos®">
+<meta name="twitter:title" content="Empezar mi proyecto | Daniel Campos">
 <meta name="twitter:description" content="Cuéntame sobre tu negocio y tu proyecto web. Te respondo en 1 a 3 días con una idea, un precio y un plazo por escrito.">
 <meta name="twitter:image" content="https://danieeelc.pages.dev/img/x.png">
 <link rel="icon" type="image/png" href="https://danieeelc.pages.dev/img/1.png">
 <link rel="apple-touch-icon" href="https://danieeelc.pages.dev/img/1.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@200..800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@200..800&family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
 <script>
 (function(){var t=null;try{t=localStorage.getItem('dc-theme')}catch(e){}
 if(t!=='light'&&t!=='dark'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
 document.documentElement.setAttribute('data-theme',t)})();
 </script>
 <style>
+.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;display:inline-block;vertical-align:-.12em}
 :root{
+  --font-display:"Bricolage Grotesque","Atkinson Hyperlegible Next",system-ui,sans-serif;
+  --font-body:"Atkinson Hyperlegible Next",system-ui,sans-serif;
   color-scheme:light;
   --paper:#efeee9;--paper-2:#e8e7e1;--surface:#f8f7f3;
   --ink:#171816;--muted:#5b5c56;
@@ -59,7 +62,7 @@ img{display:block;max-width:100%}
 ::selection{background:var(--blue-fill);color:#fff}
 :focus-visible{outline:2px solid var(--blue);outline-offset:4px}
 .w{width:min(1440px,calc(100% - 100px));margin-inline:auto}
-.mono{font-family:"DM Mono",monospace;font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase}
+.mono{font-family:var(--font-body);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase}
 em{color:var(--blue);font-style:normal;font-weight:450}
 .skip{position:fixed;z-index:1000;left:16px;top:12px;padding:10px 14px;color:#fff;background:var(--blue-fill);border-radius:10px;transform:translateY(-150%);transition:transform .2s}
 .skip:focus{transform:translateY(0)}
@@ -75,9 +78,9 @@ em{color:var(--blue);font-style:normal;font-weight:450}
 [data-theme="dark"] .logo-dark{display:block}
 .actions{display:flex;align-items:center;gap:10px}
 .nav-back{font-size:14px;margin-right:12px;color:var(--muted);transition:color .3s}
-.nav-back::before{content:"←";margin-right:8px;color:var(--blue)}
+.nav-back::before{content:"";display:inline-block;vertical-align:-3px;width:16px;height:16px;margin-right:8px;background:var(--blue);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 12H5M11 6l-6 6 6 6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 12H5M11 6l-6 6 6 6'/%3E%3C/svg%3E") center/contain no-repeat}
 .nav-back:hover{color:var(--ink)}
-.utility{width:36px;height:36px;display:grid;place-items:center;cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:50%;font:11px "DM Mono",monospace;transition:border-color .4s var(--ease),background-color .4s var(--ease),color .4s var(--ease),transform .45s var(--ease)}
+.utility{width:36px;height:36px;display:grid;place-items:center;cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:50%;font:11px var(--font-body);transition:border-color .4s var(--ease),background-color .4s var(--ease),color .4s var(--ease),transform .45s var(--ease)}
 .utility:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-soft);transform:translateY(-2px)}
 .utility svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 .ico-sun,[data-theme="dark"] .ico-moon{display:none}
@@ -125,11 +128,15 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:none;bor
 
 .send,.button{min-height:56px;display:inline-flex;align-items:center;justify-content:center;gap:28px;padding:0 28px;border:0;border-radius:999px;cursor:pointer;font-size:14px;font-weight:500;color:var(--paper);background:var(--ink);box-shadow:0 8px 20px rgba(23,24,22,.08);transition:transform .55s var(--ease),background-color .4s var(--ease),color .4s var(--ease),box-shadow .55s var(--ease)}
 .send{justify-self:start}
-.send::after{content:"↗";font-size:17px;transition:transform .5s var(--ease)}
+.send::after{content:"";width:17px;height:17px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .5s var(--ease)}
 .send:hover,.button:hover{transform:translateY(-4px);background:var(--blue-fill);color:#fff;box-shadow:0 15px 28px rgba(23,24,22,.14)}
 .send:hover::after{transform:translate(3px,-3px)}
 .send:disabled{opacity:.6;cursor:wait;transform:none}
 .button svg{width:20px;height:20px;flex:none}
+.button.btn-wa{background:#25D366;color:#052e16;box-shadow:0 10px 24px -10px rgba(37,211,102,.7)}
+.button.btn-wa:hover{background:#1fbd5b;color:#052e16;box-shadow:0 16px 30px -10px rgba(37,211,102,.8)}
+.fcols a.wa-inline{display:inline-flex;align-items:center;gap:10px}
+.wa-inline .wa-ico{width:22px;height:22px;padding:4px;border-radius:50%;background:#25D366;color:#fff;fill:currentColor;flex:none}
 .button{gap:14px}
 .note{margin:0;color:var(--muted);font-size:13.5px;line-height:1.65}
 #status{margin:0;font-weight:500;min-height:1.6em;color:var(--err)}
@@ -156,7 +163,7 @@ footer{margin:clamp(10px,2vw,28px);padding:clamp(48px,7vw,96px) 0 28px;border-ra
 .fbig{margin:0 0 clamp(40px,6vw,72px);max-width:12ch;font-size:clamp(46px,7.4vw,104px);line-height:.98;letter-spacing:-.055em;font-weight:520}
 .fbig em{color:#b9c2ff}
 .fcols{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:32px}
-.fcols h4{margin:0 0 12px;font:500 11px/1.5 "DM Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:rgba(243,241,235,.55)}
+.fcols h4{margin:0 0 12px;font:500 11px/1.5 var(--font-body);letter-spacing:.08em;text-transform:uppercase;color:rgba(243,241,235,.55)}
 .fcols p{margin:14px 0 0;max-width:17rem;color:rgba(243,241,235,.65);font-size:15px}
 .fcols a:not(.brand){display:block;padding:3px 0;font-size:15px;color:rgba(243,241,235,.85);transition:color .3s}
 .fcols a:not(.brand):hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
@@ -183,9 +190,13 @@ footer :focus-visible{outline-color:#b9c2ff}
   *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .send:hover,.button:hover{transform:none}
 }
+h1,#done h2,.process h2,.flow h3,.direct b,.fbig{font-family:var(--font-display);font-weight:600;letter-spacing:-.035em}
+.fbig{letter-spacing:-.04em}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&display=swap" rel="stylesheet"><style>body,input,select,textarea,button,.mono{font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif!important}h1,h2,h3,h1 em,h2 em{font-family:"Bricolage Grotesque",system-ui,sans-serif!important;font-style:normal!important}html[data-theme="dark"] header{box-shadow:0 12px 32px #000d;border-bottom:1px solid #ffffff24}html[data-theme="dark"] footer{background:#050505;border-top:1px solid #ffffff2e}</style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol><symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol></svg>
 <a class="skip" data-i18n="skip" href="#main">Saltar al contenido</a>
 <div class="prog" aria-hidden="true"></div>
 
@@ -238,6 +249,7 @@ footer :focus-visible{outline-color:#b9c2ff}
               <option value="Página de presentación" data-i18n="o1">Página de presentación</option>
               <option value="Sitio de varias páginas" data-i18n="o2">Sitio de varias páginas</option>
               <option value="Tienda en línea sencilla" data-i18n="o3">Tienda en línea sencilla</option>
+              <option value="Identidad de marca" data-i18n="o6">Identidad de marca</option>
               <option value="Mantenimiento mensual" data-i18n="o4">Mantenimiento mensual</option>
               <option value="Aún no lo sé" data-i18n="o5">Aún no lo sé</option>
             </select>
@@ -272,7 +284,7 @@ footer :focus-visible{outline-color:#b9c2ff}
       </ol>
       <div class="direct">
         <div><b data-i18n="sA">¿Prefieres escribir directo?</b><p data-i18n="sB">Cuéntame tu idea por WhatsApp y seguimos desde ahí.</p></div>
-        <a class="button" data-wa href="https://wa.me/50370502502?text=Hola%20Daniel%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-i18n="sW">Escríbeme por WhatsApp</span></a>
+        <a class="button btn-wa" data-wa href="https://wa.me/50370502502?text=Hola%20Daniel%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-i18n="sW">Escríbeme por WhatsApp</span></a>
       </div>
     </div>
   </section>
@@ -284,17 +296,17 @@ footer :focus-visible{outline-color:#b9c2ff}
     <div class="fcols">
       <div><a class="brand" href="/" aria-label="Daniel Campos, inicio"><img class="logo" src="https://danieeelc.pages.dev/img/2.SVG" alt="Daniel Campos"></a><p data-i18n="ftag">Diseño digital que hace crecer ideas.</p></div>
       <div><h4 data-i18n="fNav">Navegación</h4><a data-i18n="hPrj" href="/#proyecto">Proyectos</a><a data-i18n="hSvc" href="/#servicios">Servicios</a><a data-i18n="hAbout" href="/#sobre-mi">Sobre mí</a><a data-i18n="nFaq" href="/#faq">Preguntas</a></div>
-      <div><h4 data-i18n="fCon">Contacto</h4><a data-i18n="fMail" href="mailto:rs.danielcampos@gmail.com">Correo</a><a data-wa href="https://wa.me/50370502502?text=Hola%20Daniel%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">WhatsApp</a><a href="tel:+50370502502">+503 7050 2502</a></div>
+      <div><h4 data-i18n="fCon">Contacto</h4><a data-i18n="fMail" href="mailto:rs.danielcampos@gmail.com">Correo</a><a class="wa-inline" data-wa href="https://wa.me/50370502502?text=Hola%20Daniel%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a><a href="tel:+50370502502">+503 7050 2502</a></div>
       <div><h4 data-i18n="hPrj2">Proyectos</h4><a data-i18n="v1t" href="https://vimedicsv.pages.dev/" target="_blank" rel="noopener">ViMedic El Salvador</a><a data-i18n="c1t" href="/">Mi propio sitio</a></div>
     </div>
-    <div class="fb mono"><span data-i18n="rights">© 2026 Daniel Campos®. Todos los derechos reservados.</span><a data-i18n="up" href="#">Volver arriba ↑</a></div>
+    <div class="fb mono"><span data-i18n="rights">© 2026 Daniel Campos. Todos los derechos reservados.</span><a data-i18n="up" href="#">Volver arriba <svg class="i" aria-hidden="true"><use href="#i-arrow-up"/></svg></a></div>
   </div>
 </footer>
 
 <script>
 (function(){
 var root=document.documentElement, lang='es', Y=new Date().getFullYear();
-var EN={"skip":"Skip to content","h1":"Let’s start<br>your <em>project.</em>","lead":"Tell me about your business and what you need. I’ll reply within 1 to 3 days with an idea, a price and a timeline in writing.","lName":"Name","lEmail":"Email","lTel":"WhatsApp or phone","lCountry":"Country","lBiz":"Business name","lSvc":"What do you need?","o1":"Single-page site","o2":"Multi-page website","o3":"Simple online store","o4":"Monthly maintenance","o5":"Not sure yet","lMsg":"Tell me about your project","hMsg":"What does your business do and what do you want your site to achieve?","send":"Send request","note":"I’ll reply by email or WhatsApp within 1 to 3 days.","priv":"I only use your details to reply to your request and don’t share them with third parties.","dT":"Request <em>received!</em>","dP":"Thank you for telling me about your project. I’ll reply by email or WhatsApp within 1 to 3 days with an idea, a price and a timeline in writing.","dL":"Back to home","c1":"Reply within 1 to 3 days","c2":"Price and timeline in writing","sT":"What happens <em>next.</em>","sI":"This is how your project moves forward, from your first message to a live site.","p1t":"You send your request","p1d":"Tell me about your business and what you need using the form above.","p2t":"I reply","p2d":"Within 1 to 3 days, by email or WhatsApp, with an idea, a price and a timeline in writing.","p3t":"We build together","p3d":"You review a draft with me and we refine it before publishing.","p4t":"Your site goes live","p4d":"Published and ready to share with your customers.","sA":"Prefer to message directly?","sB":"Tell me your idea on WhatsApp and we’ll continue from there.","sW":"Message me on WhatsApp","fbig":"Have an idea?<br>Let’s make it <em>happen.</em>","ftag":"Digital design that helps ideas grow.","fNav":"Navigation","hPrj":"Projects","hPrj2":"Projects","hSvc":"Services","hAbout":"About me","nFaq":"FAQ","fCon":"Contact","fMail":"Email","v1t":"ViMedic El Salvador","c1t":"My own website","rights":"© "+Y+" Daniel Campos®. All rights reserved.","up":"Back to top ↑","title":"Start my project | Daniel Campos®","desc":"Tell me about your business and your web project. I’ll reply within 1 to 3 days with an idea, a price and a timeline in writing."};
+var EN={"skip":"Skip to content","h1":"Let’s start<br>your <em>project.</em>","lead":"Tell me about your business and what you need. I’ll reply within 1 to 3 days with an idea, a price and a timeline in writing.","lName":"Name","lEmail":"Email","lTel":"WhatsApp or phone","lCountry":"Country","lBiz":"Business name","lSvc":"What do you need?","o1":"Single-page site","o2":"Multi-page website","o3":"Simple online store","o4":"Monthly maintenance","o5":"Not sure yet","o6":"Brand identity","lMsg":"Tell me about your project","hMsg":"What does your business do and what do you want your site to achieve?","send":"Send request","note":"I’ll reply by email or WhatsApp within 1 to 3 days.","priv":"I only use your details to reply to your request and don’t share them with third parties.","dT":"Request <em>received!</em>","dP":"Thank you for telling me about your project. I’ll reply by email or WhatsApp within 1 to 3 days with an idea, a price and a timeline in writing.","dL":"Back to home","c1":"Reply within 1 to 3 days","c2":"Price and timeline in writing","sT":"What happens <em>next.</em>","sI":"This is how your project moves forward, from your first message to a live site.","p1t":"You send your request","p1d":"Tell me about your business and what you need using the form above.","p2t":"I reply","p2d":"Within 1 to 3 days, by email or WhatsApp, with an idea, a price and a timeline in writing.","p3t":"We build together","p3d":"You review a draft with me and we refine it before publishing.","p4t":"Your site goes live","p4d":"Published and ready to share with your customers.","sA":"Prefer to message directly?","sB":"Tell me your idea on WhatsApp and we’ll continue from there.","sW":"Message me on WhatsApp","fbig":"Have an idea?<br>Let’s make it <em>happen.</em>","ftag":"Digital design that helps ideas grow.","fNav":"Navigation","hPrj":"Projects","hPrj2":"Projects","hSvc":"Services","hAbout":"About me","nFaq":"FAQ","fCon":"Contact","fMail":"Email","v1t":"ViMedic El Salvador","c1t":"My own website","rights":"© "+Y+" Daniel Campos. All rights reserved.","up":"Back to top <svg class=\"i\" aria-hidden=\"true\"><use href=\"#i-arrow-up\"/></svg>","title":"Start my project | Daniel Campos","desc":"Tell me about your business and your web project. I’ll reply within 1 to 3 days with an idea, a price and a timeline in writing."};
 var WA={es:'https://wa.me/50370502502?text=Hola%20Daniel%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio.',en:'https://wa.me/50370502502?text=Hi%20Daniel%2C%20I%27d%20like%20a%20website%20for%20my%20business.'};
 var M={
 es:{sending:"Enviando…",send:"Enviar solicitud",pPais:"Escribe o elige tu país",noRes:"Sin resultados",err:"No se pudo enviar. Inténtalo de nuevo, escríbeme por WhatsApp al +503 7050 2502 o por correo a rs.danielcampos@gmail.com."},
@@ -413,7 +425,7 @@ form.addEventListener('submit',function(e){
 var es={}, nodes=document.querySelectorAll('[data-i18n]'), md=document.querySelector('meta[name="description"]');
 nodes.forEach(function(n){es[n.getAttribute('data-i18n')]=n.innerHTML});
 es.title=document.title; es.desc=md.getAttribute('content');
-es.rights='© '+Y+' Daniel Campos®. Todos los derechos reservados.';
+es.rights='© '+Y+' Daniel Campos. Todos los derechos reservados.';
 function setLang(l,save){
   lang=l; var d=(l==='en')?EN:es;
   nodes.forEach(function(n){n.innerHTML=d[n.getAttribute('data-i18n')]});
@@ -426,6 +438,8 @@ function setLang(l,save){
   if(save){try{localStorage.setItem('dc-lang',l)}catch(e){}}
 }
 langBtn.addEventListener('click',function(){setLang(lang==='en'?'es':'en',true)});
+var PRE={landing:'Página de presentación',sitio:'Sitio de varias páginas',tienda:'Tienda en línea sencilla',marca:'Identidad de marca',mant:'Mantenimiento mensual'};
+try{var qs=new URLSearchParams(location.search).get('s');if(PRE[qs])document.getElementById('servicio').value=PRE[qs]}catch(x){}
 var tb=document.getElementById('topbar');
 function sc(){var h=root.scrollHeight-innerHeight;root.style.setProperty('--p',h>0?Math.min(1,scrollY/h):0);tb.classList.toggle('scrolled',scrollY>20)}
 addEventListener('scroll',sc,{passive:true});sc();
