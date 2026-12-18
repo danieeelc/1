@@ -1149,3 +1149,19 @@ html[data-theme="dark"] .site-footer{background:#050505;margin-top:-28px;padding
 .card-actions{display:grid;gap:8px}.card-actions .btn-wa{width:100%;justify-content:center;margin:0}
 .slide .cta-pair{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.slide .cta-pair>*{margin:0}
 .art-orbit{display:none}
+
+/* Footer: espacio para que el panel de contacto no le caiga encima */
+.site-footer { margin-top: clamp(40px, 7vw, 72px); }
+
+/* Modo oscuro: el footer se mete 44px bajo la esquina redondeada de la página.
+   Le sumo ese mismo valor al padding para que su contenido arranque después del borde. */
+:root[data-theme="dark"] .site-footer {
+  margin-top: -44px;
+  padding-top: calc(44px + clamp(40px, 7vw, 72px));
+}
+@media (max-width: 820px) {
+  :root[data-theme="dark"] .site-footer {
+    margin-top: -30px;
+    padding-top: calc(30px + 48px);
+  }
+}
